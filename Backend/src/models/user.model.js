@@ -18,11 +18,11 @@ const userSchema = new mongoose.Schema({
     },
     role: {
         type: String,
-        enum: [ 'user', 'artist' ],
+        enum: ['user', 'artist'],
         default: "user"
     }
 
-}, { timestamps: true } )
+}, { timestamps: true })
 
-const userModel = ("user", userSchema)
+const userModel = mongoose.model("user", userSchema)
 module.exports = userModel
